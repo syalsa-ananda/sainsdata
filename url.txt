@@ -1,0 +1,9 @@
+# 📊 Dataset WHO
+https://www.who.int/data/gho/data/indicators
+
+# 📈 Dashboard Streamlit (local)
+http://localhost:8501
+
+# 📓 EDA Notebook (Colab)
+https://colab.research.google.com/drive/1FO7Yz_7EHkj5qpcUUeQefeIgwbYIp19t?usp=sharing
+
