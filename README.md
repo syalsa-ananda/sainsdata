@@ -195,7 +195,6 @@ pip install -r requirements.txt
 | ------------------------------------------------- | -------------------------------------- | ------------------------------------------- |
 | Perbedaan hasil korelasi antara Colab & Streamlit | perbedaan metode join data / nilai NaN | Menyamakan metode cleaning dan penggabungan |
 | Error pip / streamlit                             | Environment salah                      | Pastikan `venv` aktif sebelum install       |
-| Garis hijau di VS Code                            | Import belum digunakan                 | Gunakan import atau tambahkan `# noqa`      |
 | Data tidak muncul di dashboard                    | rentang tahun terlalu sempit           | Perluas rentang tahun filter                |
 
 ---
@@ -213,7 +212,7 @@ Dengan dashboard interaktif ini, pembuat kebijakan atau peneliti dapat:
 
 ## 👩‍💻 Author
 
-* **Nama:** [Nama Kamu]
+* **Nama:**  Siti Samriah (E1E123051) dan Syalsa Ananda (E1E123052)
 * 📅 *Terakhir diperbarui:* 28 Oktober 2025
 * 🧠 Dibuat menggunakan: Python & Streamlit
 
